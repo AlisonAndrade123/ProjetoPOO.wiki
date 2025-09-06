@@ -4,14 +4,14 @@
     -   [Model](Model)
     -   [Service](Service)
     -   [View](View)
-        -   *[AdminView.fxml](View/AdminView)*
-        -   *[CadastroView.fxml](View/CadastroView.fxml)*
+        -   *[AdminView](AdminView)*
+        -   *[CadastroView(CadastroView)*
         -   *[CadastrarProdutoView](CadastrarProdutoView)*
-        -   *[CarrinhoView.fxml](View/CarrinhoView.)*
-        -   *[HistoricoView.fxml](View/HistoricoView.fxml)*
-        -   *[LoginView.fxml](View/LoginView.)*
-        -   *[PagamentoView.fxml](View/PagamentoView.fxml)*
-        -   *[ProdutosView.fxml](View/ProdutosView.)*
+        -   *[CarrinhoView](CarrinhoView)*
+        -   *[HistoricoView](HistoricoView)*
+        -   *[LoginView](LoginView)*
+        -   *[PagamentoView](PagamentoView)*
+        -   *[ProdutosView](ProdutosView)*
 
 ---
 

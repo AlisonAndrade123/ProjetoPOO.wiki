@@ -4,7 +4,7 @@
     -   [Model](Model)
     -   [Service](Service)
     -   [View](View)
-        -   *[AdminView.fxml](View/AdminView.fxml.md)*
+        -   *[AdminView.fxml](View/AdminView.md)*
         -   *[CadastroView.fxml](View/CadastroView.fxml.md)*
         -   *[CadastrarProdutoView.fxml](View/CadastrarProdutoView.fxml.md)*
         -   *[CarrinhoView.fxml](View/CarrinhoView..md)*

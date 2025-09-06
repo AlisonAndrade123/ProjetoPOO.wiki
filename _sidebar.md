@@ -6,7 +6,7 @@
     -   [View](View)
         -   *[AdminView.fxml](View/AdminView)*
         -   *[CadastroView.fxml](View/CadastroView.fxml)*
-        -   *[CadastrarProdutoView.fxml](View/CadastrarProdutoView.fxml)*
+        -   *[CadastrarProdutoView](CadastrarProdutoView)*
         -   *[CarrinhoView.fxml](View/CarrinhoView.)*
         -   *[HistoricoView.fxml](View/HistoricoView.fxml)*
         -   *[LoginView.fxml](View/LoginView.)*

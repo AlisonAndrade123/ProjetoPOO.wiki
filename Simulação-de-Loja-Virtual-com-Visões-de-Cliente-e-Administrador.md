@@ -88,11 +88,11 @@ simulador-loja-poo/
 
 Para mais detalhes sobre partes específicas do projeto, consulte as seguintes páginas:
 
--   [[Controller]]
--   [[Dao]]
--   [[Model]]
--   [[Pagamento]]
--   [[Service]]
--   [[Util]]
--   [[View]]
--   [[Prints do sistema em funcionamento]]
+-   [Controller](Controller)
+-   [Dao](Dao)
+-   [Model](Model)
+-   [Pagamento](Pagamento)
+-   [Service](Service)
+-   [Util](Util)
+-   [View](View)
+-   [Prints do sistema em funcionamento](Prints-do-sistema-em-Funcionamento)

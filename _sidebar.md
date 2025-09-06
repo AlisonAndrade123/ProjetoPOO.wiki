@@ -4,14 +4,14 @@
     -   [Model](Model)
     -   [Service](Service)
     -   [View](View)
-        -   *[AdminView.fxml](View/AdminView.fxml)*
-        -   *[CadastroView.fxml](View/CadastroView.fxml)*
-        -   *[CadastrarProdutoView.fxml](View/CadastrarProdutoView.fxml)*
-        -   *[CarrinhoView.fxml](View/CarrinhoView.fxml)*
-        -   *[HistoricoView.fxml](View/HistoricoView.fxml)*
-        -   *[LoginView.fxml](View/LoginView.fxml)*
-        -   *[PagamentoView.fxml](View/PagamentoView.fxml)*
-        -   *[ProdutosView.fxml](View/ProdutosView.fxml)*
+        -   *[AdminView.fxml](View/AdminView.fxml.md)*
+        -   *[CadastroView.fxml](View/CadastroView.fxml.md)*
+        -   *[CadastrarProdutoView.fxml](View/CadastrarProdutoView.fxml.md)*
+        -   *[CarrinhoView.fxml](View/CarrinhoView..md)*
+        -   *[HistoricoView.fxml](View/HistoricoView.fxml.md)*
+        -   *[LoginView.fxml](View/LoginView..md)*
+        -   *[PagamentoView.fxml](View/PagamentoView.fxml.md)*
+        -   *[ProdutosView.fxml](View/ProdutosView..md)*
 
 ---
 
@@ -22,10 +22,10 @@
 ---
 
 ### **Prints do sistema em funcionamento**
--   [Tela de Login e Autenticação](prints-do-sistema/-Tela-de-Login-e-Autênticação)
--   [Tela de Cadastro de Novo Usuário](prints-do-sistema/Tela-de-Cadastro-de-Novo-Usuário)
+-   [Tela de Login e Autenticação](prints-do-sistema/-Tela-de-Login-e-Autênticação.md)
+-   [Tela de Cadastro de Novo Usuário](prints-do-sistema/Tela-de-Cadastro-de-Novo-.md)
 -   [Tratamento de Erro na Autenticação](prints-do-sistema/Tratamento-de-Erro-na-Autenticação.md)
--   [Tela Principal da Loja (Visão do Cliente)](<prints-do-sistema/Tela-Principal-da-Loja-(Visão-do-Cliente)>)
+-   [Tela Principal da Loja (Visão do Cliente)](<prints-do-sistema/Tela-Principal-da-Loja-(Visão-do-Cliente).md>)
 -   [Funcionalidade de Busca de Produtos](prints-do-sistema/Funcionalidade-de-Busca-de-Produtos.md)
 -   [Filtragem de Produtos por Categoria](prints-do-sistema/Filtragem-de-Produtos-por-Categoria.md)
 -   [Tela de Histórico de Compras](prints-do-sistema/Tela-de-Histórico-de-Compras.md)

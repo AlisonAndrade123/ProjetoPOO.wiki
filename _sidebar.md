@@ -5,7 +5,7 @@
     -   [Service](Service)
     -   [View](View)
         -   *[AdminView](AdminView)*
-        -   *[CadastroView(CadastroView)*
+        -   *[CadastroView](CadastroView)*
         -   *[CadastrarProdutoView](CadastrarProdutoView)*
         -   *[CarrinhoView](CarrinhoView)*
         -   *[HistoricoView](HistoricoView)*

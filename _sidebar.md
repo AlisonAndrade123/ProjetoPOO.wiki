@@ -23,7 +23,7 @@
 
 ### **Prints do sistema em funcionamento**
 -   [Tela de Login e Autenticação](Tela-de-Login-e-Autenticação)
--   [Tela de Cadastro de Novo Usuário](Tela-de-Cadastro-de-Novo-)
+-   [Tela de Cadastro de Novo Usuário](Tela-de-Cadastro-de-Novo-Usuário)
 -   [Tratamento de Erro na Autenticação](Tratamento-de-Erro-na-Autenticação)
 -   [Tela Principal da Loja (Visão do Cliente)](<Tela-Principal-da-Loja-(Visão-do-Cliente)>)
 -   [Funcionalidade de Busca de Produtos](Funcionalidade-de-Busca-de-Produtos)
